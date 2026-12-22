@@ -1,0 +1,24 @@
+{
+  "zones": {
+    "A": {
+      "per_km2": 50.0,
+      "band": 1
+    },
+    "B": {
+      "per_km2": 633.333,
+      "band": 3
+    },
+    "C": {
+      "per_km2": 25.0,
+      "band": 0
+    },
+    "D": null
+  },
+  "regional_per_km2": 51.304,
+  "duplicate_labels": {
+    "north": [
+      "A",
+      "C"
+    ]
+  }
+}
